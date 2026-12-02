@@ -1,0 +1,6 @@
+{
+  "name": "SHATTER RUSH 3D",
+  "description": "High-speed 3D obstacle course and destruction physics racer built with Three.js featuring procedural PBR environments, glass-shattering physics, and procedural Web Audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
